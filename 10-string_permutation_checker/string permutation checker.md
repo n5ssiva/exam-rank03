@@ -5,7 +5,7 @@ Allowed functions: None
 
   Write a function that determines if two strings are permutations of each other.
   Case sensitive. White-space and punctuation count as regular characters.
-  Empty strings are permutations of each other.
+  Empty strings are permutations of each other.   
   
   Your function must be declared as follows:
   
